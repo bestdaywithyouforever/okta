@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kawaii Dashboard | Pink Profile (Contact Dihilangkan)</title>
+    <!-- Menggunakan font Poppins dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --pink-light: #fda6c3; /* Warna latar belakang sangat muda */
+            --pink-main: #ff69b4; /* Pink utama/Hot Pink */
+            --text-color: #333;
+            --border-radius-main: 30px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--pink-light);
+            min-height: 100vh;
+            padding-top: 20px;
+        }
+
+        /* --- Navbar Styling --- */
+        .navbar {
+            display: flex;
+            justify-content: space-between; /* Memisahkan HOME di kiri dan LOGOUT di kanan */
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 10px 40px;
+        }
+
+        .nav-item {
+            text-decoration: none;
+            color: var(--pink-main);
+            font-weight: 600;
+            font-size: 1.1em;
+            display: flex;
+            align-items: center;
+            transition: opacity 0.2s;
+        }
+
+        .nav-item:hover {
+            opacity: 0.7;
+        }
+
+        .nav-item .icon {
+            margin-right: 5px;
+            font-size: 1.2em;
+        }
+
+        /* LOGOUT Button */
+        .logout-button {
+            background-color: var(--pink-main);
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: var(--border-radius-main);
+            font-weight: 600;
+            transition: background-color 0.2s;
+            box-shadow: 0 4px 6px rgba(255, 105, 180, 0.4);
+        }
+
+        .logout-button:hover {
+            background-color: #ff88c4;
+        }
+
+        /* --- Profile Card Styling --- */
+        .profile-container {
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .profile-card {
+            background-color: white;
+            width: 100%;
+            max-width: 800px;
+            padding: 40px 60px;
+            border-radius: var(--border-radius-main);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        /* Profile Picture */
+        .profile-pic-container {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, var(--pink-main), var(--pink-light));
+            padding: 5px; /* Efek border pink */
+            margin: 0 auto 30px;
+        }
+
+        .profile-pic {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+            border: 3px solid white; /* Cincin putih bagian dalam */
+        }
+
+        /* Titles */
+        .main-title {
+            color: var(--pink-main);
+            font-weight: 700;
+            font-size: 2em;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: var(--text-color);
+            font-weight: 400;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+        }
+
+        /* About Me */
+        .about-me p {
+            color: var(--text-color);
+            line-height: 1.8;
+            font-size: 1em;
+            max-width: 90%;
+            margin: 0 auto;
+            text-align: center; /* Sesuaikan dengan gambar asli */
+            padding-bottom: 30px;
+        }
+        
+        /* Menghilangkan italic dan memberi warna pink pada teks yang diapit bintang */
+        .about-me p em { 
+            font-style: normal;
+            font-weight: 600;
+            color: var(--pink-main);
+        }
+
+        /* Divider */
+        .divider {
+            border: none;
+            border-top: 3px dotted var(--pink-main);
+            opacity: 0.5;
+            width: 60%;
+            margin: 20px auto 40px;
+        }
+
+        /* Skills Section */
+        .skills-section h2 {
+            color: var(--pink-main);
+            font-weight: 600;
+            font-size: 1.5em;
+            margin-bottom: 25px;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .skill-button {
+            background-color: white;
+            color: var(--pink-main);
+            border: 2px solid var(--pink-main);
+            padding: 10px 20px;
+            border-radius: var(--border-radius-main);
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s, box-shadow 0.2s;
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(255, 105, 180, 0.2);
+        }
+
+        .skill-button:hover {
+            background-color: var(--pink-light);
+            box-shadow: 0 4px 8px rgba(255, 105, 180, 0.4);
+        }
+
+        .skill-button span {
+            margin-right: 8px;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+      
+        <a href="#" class="nav-item"><span class="icon">🏠</span> HOME</a>
+        
+      
+        <a href="index.html" class="logout-button">💖 LOGOUT</a>
+    </header>
+
+    <main class="profile-container">
+        <div class="profile-card">
+            <div class="profile-header">
+                <div class="profile-pic-container">
+               
+                    <img src="neko.png" alt="Profile Picture" class="profile-pic">
+                </div>
+                <h1 class="main-title">Halo! Saya Siswa SMK Maarif</h1>
+                <p class="subtitle">Kelas XI TJKT 2 </p>
+            </div>
+
+            <div class="about-me">
+                <p>
+                    Halo semuanya, perkenalkan nama saya Riyanti Okta Pratiwi.
+Saya siswi kelas XI TJKT 2 di SMK. Saat ini saya sedang mendalami dunia Teknik Jaringan Komputer dan Telekomunikasi, karena saya tertarik dengan cara kerja jaringan, perangkat, dan teknologi yang terus berkembang.
+
+Saya berharap bisa terus belajar, menambah pengalaman, dan meningkatkan kemampuan saya di bidang IT. Semoga dengan bergabung di kelas ini, saya bisa lebih aktif, percaya diri, dan bermanfaat untuk teman-teman serta lingkungan sekolah.
+                </p>
+            </div>
+
+            <hr class="divider">
+
+            <div class="skills-section">
+                <h2>Skill yang Saya Suka!</h2>
+                <div class="skills-list">
+                    <button class="skill-button"><span>🗃️</span> Komputer Merakit</button>
+                    <button class="skill-button"><span>😊</span> Instalasi Sistem OS</button>
+                    <button class="skill-button"><span>🌱</span> Setting Jaringan</button>
+                    <button class="skill-button"><span>⭐</span> Maintenence Hardware</button>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
